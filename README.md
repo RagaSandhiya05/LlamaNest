@@ -40,6 +40,7 @@ Llama 3.2 3B
 StrOutputParser
   ↓
 AI Response
+
 ```
 
 ## 📂 Project Structure
@@ -50,6 +51,7 @@ LlamaNest/
 ├── app.py
 ├── requirements.txt
 └── README.md
+
 ```
 
 ## ⚙️ Installation
@@ -59,24 +61,28 @@ LlamaNest/
 ```bash
 git clone https://github.com/your-username/LlamaNest.git
 cd LlamaNest
+
 ```
 
 ### 2. Create a virtual environment
 
 ```bash
 python -m venv venv
+
 ```
 
 Activate it on Windows:
 
 ```bash
 venv\Scripts\activate
+
 ```
 
 ### 3. Install dependencies
 
 ```bash
 pip install -r requirements.txt
+
 ```
 
 ### 4. Install Ollama
@@ -86,13 +92,15 @@ Download and install Ollama from the official website.
 After installation, download the Llama 3.2 3B model:
 
 ```bash
-ollama pull Llama 3.2 3B
+ollama pull llama3.2:3b
+
 ```
 
 You can test the model using:
 
 ```bash
-ollama run Llama 3.2 3B
+ollama run llama3.2:3b
+
 ```
 
 ## ▶️ Run the Application
@@ -101,12 +109,14 @@ Start the Streamlit application:
 
 ```bash
 streamlit run app.py
+
 ```
 
 The application will open in your browser at:
 
 ```text
 http://localhost:8501
+
 ```
 
 ## 💬 Example
@@ -115,6 +125,7 @@ http://localhost:8501
 
 ```text
 What is Artificial Intelligence?
+
 ```
 
 **LlamaNest:**
@@ -123,6 +134,7 @@ What is Artificial Intelligence?
 Artificial Intelligence (AI) is a branch of computer
 science focused on creating systems that can perform
 tasks that normally require human intelligence.
+
 ```
 
 ## 🔄 How It Works
@@ -131,9 +143,28 @@ LlamaNest uses a simple LangChain pipeline:
 
 ```python
 chain = prompt | llm | output_parser
+
 ```
 
 The user's query is first inserted into the prompt template. The prompt is then sent to the **Llama 3.2 3B model through Ollama**. Finally, `StrOutputParser` converts the model output into a readable response that is displayed through Streamlit.
+
+## 📸 Screenshots
+
+### 🏠 LlamaNest Chatbot Interface
+
+<img width="965" height="237" alt="Screenshot 2026-08-29 165218" src="https://github.com/user-attachments/assets/c0077c40-22b3-4607-9e51-85501425f265" />
+
+### 💬 User Query Input
+
+<img width="965" height="237" alt="Screenshot 2026-08-29 165258" src="https://github.com/user-attachments/assets/b284b41a-4412-4e96-8980-8b51f4a55547" />
+
+### 🤖 AI-Generated Response
+
+<img width="965" height="783" alt="Screenshot 2026-08-29 165536" src="https://github.com/user-attachments/assets/5b510aa2-dc95-4510-84d3-a00a12afa9eb" />
+
+### 📖 Detailed AI Response
+
+<img width="965" height="590" alt="Screenshot 2026-08-29 165557" src="https://github.com/user-attachments/assets/d6888be6-d2b2-4e90-b029-e328a6d08633" />
 
 
 ## 🎯 Learning Objectives
